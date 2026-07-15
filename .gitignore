@@ -1,0 +1,13 @@
+# Ignore local python virtual environments
+venv/
+.env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignore heavy ML model weights
+*.safetensors
+*.npz
+
+# macOS system files
+.DS_Store
